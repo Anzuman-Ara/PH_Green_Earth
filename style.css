@@ -1,0 +1,40 @@
+/* Custom CSS */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.banner {
+    position: relative;
+    overflow: hidden;
+}
+
+.banner-leaf-left, .banner-leaf-right {
+    position: absolute;
+    top: 0;
+    z-index: 0;
+}
+
+.banner-leaf-left {
+    left: 0;
+}
+
+.banner-leaf-right {
+    right: 0;
+}
+
+.light-green-badge {
+    background-color: #d7efd3;
+    color: #4B5563; /* A dark gray for better readability */
+}
+
+/* Custom button style for the "More" button */
+.btn-custom {
+    background-color: #215E39;
+    color: white;
+    border: none;
+    transition: background-color 0.3s ease;
+}
+
+.btn-custom:hover {
+    background-color: #1E4D31; /* A slightly darker green for the hover effect */
+}
